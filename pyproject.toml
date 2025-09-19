@@ -1,0 +1,11 @@
+[project]
+name = "mlflow-feedback"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mlflow[databricks]>=3.4.0",
+    "openai-agents[litellm]>=0.3.1",
+    "openai[litellm]>=1.108.0",
+]
